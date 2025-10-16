@@ -21,3 +21,5 @@ NovoPedido={
 requests.put(f'https://68dea903898434f413559792.mockapi.io/Restaurante/{id}',NovoPedido)
 
 
+
+

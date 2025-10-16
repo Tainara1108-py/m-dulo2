@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="">digite o valr que voce deseja sacar</label>
+    <input id="input1" type="text">
+    <button id="b">click para sacar</button>
+    <p id="p"></p>
+
+    <script>
+        let saldo=1000
+        document.getElementById('b').addEventListener('click',function(){
+        let saque=document.getElementById('input1').value
+        let resultado=saldo-saque
+        document.getElementById('p').textContent=resultado
+        })
+        let numero =1
+        let numero2=2
+        document.getElementById('p').textContent=numero
+    </script>
+</body>
+</html>

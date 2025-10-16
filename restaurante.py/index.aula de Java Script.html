@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula de Java Script</title>
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css">
+</head>
+<body>
+   <h1>id='texto>bem vindo</h1>
+   <input id="login" placeholder="digite seu email" type="text">
+   <input id='senha'placeholder='digite sua senha' type="text">
+   <button onclick="validador()">digite aqui para logar</button>
+<script>
+    function validador(){
+        login=document.getElementById('login').value
+    if(login=='tainara@gmail'){
+        document.getElementById('texto').innerText='voce acessou o sistema'
+    }
+    }
+
+</script>
+</body>
+</html>
